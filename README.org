@@ -1,0 +1,9 @@
+#+TITLE: Advent of Code 2026
+
+These are my solutions for Advent of Code 2026. I'm using it as an
+excuse to learn languages, so expect very awful code, as it's the
+first time I'm using them.
+
+As is Advent of Code's policy, this repository only contains my
+solutions, with no inputs or puzzle text. You can find them at
+[[https://adventofcode.com/2026/]]
